@@ -1,0 +1,291 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#111;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* HEADER */
+.header{
+    width:100%;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+    background:black;
+    transition:.4s;
+}
+
+.header.active{
+    background:rgba(0,0,0,.95);
+    backdrop-filter:blur(10px);
+    box-shadow:0 5px 20px rgba(0,0,0,.4);
+}
+
+/* NAV */
+.nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 20px;
+    position:relative;
+}
+
+/* LOGO */
+.logo img{
+    width:120px;
+    height:90px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+/* MENU DESKTOP */
+.menu{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+.menu a:hover{
+    color:#00bfff;
+}
+
+/* HAMBURGUESA */
+.menu-toggle{
+    display:none;
+    font-size:30px;
+    color:white;
+    cursor:pointer;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    .menu-toggle{
+        display:block;
+    }
+
+    .menu{
+        display:none;
+        position:absolute;
+        top:100%;
+        left:0;
+        width:100%;
+        background:black;
+
+        flex-direction:column;
+        text-align:center;
+        gap:20px;
+        padding:20px 0;
+
+        z-index:9999;
+    }
+
+    .menu.active{
+        display:flex;
+    }
+
+    .hero-content h1{
+        font-size:36px;
+    }
+
+    .hero-content p{
+        font-size:16px;
+    }
+
+    .logo img{
+        width:80px;
+        height:60px;
+    }
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    background:url("https://i.pinimg.com/1200x/63/d6/cd/63d6cd8e3c6309595240d4495839b42f.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-position: 50% 30%;
+
+    position:relative;
+
+    top: 30% 10%
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(197, 191, 191, 0.45);
+}
+
+.hero img{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-2;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.45);
+    z-index:-1;
+}
+
+.hero-content h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:20px;
+    max-width:700px;
+    margin:auto;
+    margin-bottom:30px;
+}
+
+/* BOTÓN */
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#00bfff;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#009acd;
+}
+
+/* REDES */
+.redes-sociales{
+    margin-top:20px;
+    display:flex;
+    justify-content:center;
+    gap:15px;
+}
+
+.redes-sociales img{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+}
+
+/* SERVICIOS */
+.servicios{
+    padding:100px 10%;
+    text-align:center;
+}
+
+.servicios h2{
+    font-size:45px;
+    margin-bottom:50px;
+}
+
+.contenedor-servicios{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+}
+
+.card{
+    width:300px;
+    background:#1c1c1c;
+    padding:40px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#00bfff;
+    margin-bottom:20px;
+}
+
+/* GALERÍA */
+.galeria{
+    padding:100px 10%;
+    background:#181818;
+    text-align:center;
+}
+
+.galeria h2{
+    font-size:45px;
+    margin-bottom:50px;
+}
+
+.contenedor-galeria{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.contenedor-galeria img{
+    width:350px;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.contenedor-galeria img:hover{
+    transform:scale(1.05);
+}
+
+/* CONTACTO */
+.contacto{
+    padding:100px 20px;
+    text-align:center;
+}
+
+.contacto h2{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.contacto p{
+    margin-bottom:30px;
+}
+
+/* FOOTER */
+.footer{
+    background:black;
+    text-align:center;
+    padding:30px;
+}
+
